@@ -1,0 +1,1 @@
+{"description":"Dual-mode cbBTC scalper for make.fun btc-race-4h-20261201-1000: exact-DP tranche tape on the dev window plus a causal live scalper.","license":"MIT","main":"main.ts","name":"makefun-btc-race-4h-1000","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
